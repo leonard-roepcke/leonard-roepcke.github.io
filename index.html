@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Leonard Röpcke · Portfolio</title>
-<meta name="description" content="Leonard Röpcke – Informatik-Student. Projekte rund um Hardware-Simulation, Web-Tools, Lern-Apps und Algorithmen.">
+<meta name="description" content="Leonard Röpcke – computer science student building hardware simulators, developer tools, learning apps and algorithms.">
 <meta name="theme-color" content="#0b0b10">
 <meta property="og:title" content="Leonard Röpcke · Portfolio">
-<meta property="og:description" content="Informatik-Student. Hardware-Simulation, Web-Tools, Lern-Apps und Algorithmen.">
+<meta property="og:description" content="Computer science student. Hardware simulation, developer tools, learning apps and algorithms.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://leonard-roepcke.github.io/">
 <meta property="og:image" content="https://leonard-roepcke.github.io/img/phdl.webp">
@@ -427,20 +427,51 @@ footer a:hover { color: var(--text); }
     .more-head { margin-top: 72px; }
     .contact-card { padding: 56px 22px; }
 }
+
+.ai-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.02em;
+    padding: 3px 9px 3px 7px;
+    border-radius: 999px;
+    color: #ffd59a;
+    background: rgba(255, 184, 107, 0.1);
+    border: 1px solid rgba(255, 184, 107, 0.28);
+    white-space: nowrap;
+    cursor: help;
+}
+
+.ai-badge svg { width: 11px; height: 11px; fill: currentColor; }
+
+.feature-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 10px; }
+.feature-meta .feature-kicker { margin-bottom: 0; }
+.card-meta { display: flex; align-items: center; gap: 8px; }
+
+.ai-note {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 18px;
+    font-size: 0.9rem;
+    color: var(--text-dim);
+}
 </style>
 </head>
 <body>
 <div class="backdrop" aria-hidden="true"></div>
 
 <header id="top">
-    <nav class="container" aria-label="Hauptnavigation">
+    <nav class="container" aria-label="Main navigation">
         <a href="#home" class="logo"><span class="logo-mark">LR</span>Leonard Röpcke</a>
         <ul class="nav-links">
-            <li><a href="#projects">Projekte</a></li>
-            <li><a href="#about">Über mich</a></li>
-            <li><a href="#contact">Kontakt</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
         </ul>
-        <a href="https://github.com/leonard-roepcke" class="icon-link" target="_blank" rel="noopener" aria-label="GitHub-Profil">
+        <a href="https://github.com/leonard-roepcke" class="icon-link" target="_blank" rel="noopener" aria-label="GitHub profile">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
         </a>
     </nav>
@@ -450,28 +481,28 @@ footer a:hover { color: var(--text); }
     <section id="home">
         <div class="container hero-grid">
             <div>
-            <div class="status reveal"><span class="status-dot"></span>Informatik-Student · offen für Projekte</div>
-            <h1 class="hero-title reveal">Hallo, ich bin<br><span class="gradient-text">Leonard.</span></h1>
-            <p class="hero-lead reveal">Ich baue Werkzeuge, die ich selbst benutzen will: eine <strong>Hardware-Sprache, die im Browser CPUs simuliert</strong>, einen <strong>Tastatur-Layout-Editor</strong>, einen <strong>lokalen Sprachassistenten</strong> und Lern-Apps für Uni und Alltag.</p>
+            <div class="status reveal"><span class="status-dot"></span>Computer science student · open to projects</div>
+            <h1 class="hero-title reveal">Hi, I'm<br><span class="gradient-text">Leonard.</span></h1>
+            <p class="hero-lead reveal">I build tools I want to use myself: a <strong>hardware language that simulates CPUs in the browser</strong>, a <strong>keyboard layout editor</strong>, a <strong>local voice assistant</strong> and learning apps for university and everyday life.</p>
             <div class="hero-actions reveal">
-                <a href="#projects" class="btn btn-primary">Projekte ansehen
+                <a href="#projects" class="btn btn-primary">See projects
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16.6 5.7 10.3l1.4-1.4 4.9 4.9 4.9-4.9 1.4 1.4z"/></svg>
                 </a>
                 <a href="mailto:leonard@roepcke.me" class="btn">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.2V17h16V7.2l-8 5.3zM5.4 7 12 11.4 18.6 7z"/></svg>
-                    E-Mail schreiben
+                    Send an email
                 </a>
             </div>
             <div class="hero-stats reveal">
-                <div><div class="stat-value">40+</div><div class="stat-label">Öffentliche Repos</div></div>
-                <div><div class="stat-value">7</div><div class="stat-label">Live-Demos</div></div>
-                <div><div class="stat-value">Python · TS · Rust</div><div class="stat-label">Hauptsprachen</div></div>
+                <div><div class="stat-value">40+</div><div class="stat-label">Public repos</div></div>
+                <div><div class="stat-value">7</div><div class="stat-label">Live demos</div></div>
+                <div><div class="stat-value">Python · TS · Rust</div><div class="stat-label">Main languages</div></div>
             </div>
             </div>
             <div class="hero-visual reveal" aria-hidden="true">
                 <div class="code-window">
                     <div class="code-bar"><i></i><i></i><i></i><span>adder.phdl</span></div>
-<pre><span class="tok-c"># Hardware, geschrieben wie Python</span>
+<pre><span class="tok-c"># Hardware, written like Python</span>
 <span class="tok-k">chip</span> <span class="tok-f">FullAdder</span>(a, b, cin) -&gt; (sum, cout):
     sum  = a ^ b ^ cin
     cout = (a &amp; b) | (cin &amp; (a ^ b))
@@ -490,91 +521,92 @@ footer a:hover { color: var(--text); }
     <section id="projects">
         <div class="container">
             <div class="section-head reveal">
-                <span class="eyebrow">Ausgewählte Arbeiten</span>
-                <h2>Projekte, auf die ich stolz bin</h2>
-                <p>Alles läuft direkt im Browser, ohne Installation. Einfach anklicken und ausprobieren.</p>
+                <span class="eyebrow">Selected work</span>
+                <h2>Projects I'm proud of</h2>
+                <p>Everything runs right in the browser, no install needed. Just click and try it.</p>
+                <p class="ai-note"><span class="ai-badge" title="Largely written with AI (Claude Code) under my direction"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>AI-built</span>Code largely written with AI (Claude Code) under my direction: I designed, tested and shipped it.</p>
             </div>
 
             <div class="featured">
                 <article class="feature reveal">
-                    <a class="feature-media" href="https://leonard-roepcke.github.io/phdl/" target="_blank" rel="noopener" aria-label="phdl öffnen">
-                        <img src="img/phdl.webp" alt="Startseite von phdl mit Code-Beispiel eines 8-Bit-Addierers" loading="lazy" width="1200" height="750">
+                    <a class="feature-media" href="https://leonard-roepcke.github.io/phdl/" target="_blank" rel="noopener" aria-label="Open phdl">
+                        <img src="img/phdl.webp" alt="phdl landing page with an 8-bit adder code example" loading="lazy" width="1200" height="750">
                     </a>
                     <div class="feature-body">
-                        <div class="feature-kicker">01 · Hardware-Beschreibungssprache</div>
+                        <div class="feature-meta"><div class="feature-kicker">01 · Hardware description language</div><span class="ai-badge" title="Largely written with AI (Claude Code) under my direction"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>AI-built</span></div>
                         <h3>phdl</h3>
-                        <p>Hardware, geschrieben wie Python. Logik-Gatter zu Chips gruppieren, eigene Flip-Flops verdrahten und ganze CPUs im Browser simulieren.</p>
+                        <p>Hardware, written like Python. Group logic gates into chips, wire up your own flip-flops and simulate whole CPUs in the browser.</p>
                         <ul class="feature-points">
-                            <li>Eigene Sprache mit Generics, Schleifen und Rückkopplung</li>
-                            <li>Live-Schaltplan für jede Ebene der Hierarchie</li>
-                            <li>Simulator in Rust, kompiliert zu WebAssembly</li>
+                            <li>Custom language with generics, loops and feedback</li>
+                            <li>Live schematic for every level of the hierarchy</li>
+                            <li>Simulator in Rust, compiled to WebAssembly</li>
                         </ul>
-                        <div class="tags"><span class="tag">Rust</span><span class="tag">WebAssembly</span><span class="tag">TypeScript</span><span class="tag">Compilerbau</span></div>
+                        <div class="tags"><span class="tag">Rust</span><span class="tag">WebAssembly</span><span class="tag">TypeScript</span><span class="tag">Compilers</span></div>
                         <div class="links">
-                            <a class="link primary" href="https://leonard-roepcke.github.io/phdl/" target="_blank" rel="noopener">Playground öffnen <span class="arrow">↗</span></a>
+                            <a class="link primary" href="https://leonard-roepcke.github.io/phdl/" target="_blank" rel="noopener">Open playground <span class="arrow">↗</span></a>
                             <a class="link" href="https://github.com/leonard-roepcke/phdl" target="_blank" rel="noopener">Code <span class="arrow">↗</span></a>
                         </div>
                     </div>
                 </article>
 
                 <article class="feature reveal">
-                    <a class="feature-media" href="https://leonard-roepcke.github.io/moonlander-layout-editor/" target="_blank" rel="noopener" aria-label="Moonlander Layout Editor öffnen">
-                        <img src="img/moonlander.webp" alt="Moonlander Layout Editor mit Split-Tastatur-Vorschau" loading="lazy" width="1200" height="750">
+                    <a class="feature-media" href="https://leonard-roepcke.github.io/moonlander-layout-editor/" target="_blank" rel="noopener" aria-label="Open Moonlander Layout Editor">
+                        <img src="img/moonlander.webp" alt="Moonlander Layout Editor with split keyboard preview" loading="lazy" width="1200" height="750">
                     </a>
                     <div class="feature-body">
-                        <div class="feature-kicker">02 · Developer-Tool</div>
+                        <div class="feature-meta"><div class="feature-kicker">02 · Developer tool</div><span class="ai-badge" title="Largely written with AI (Claude Code) under my direction"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>AI-built</span></div>
                         <h3>Moonlander Layout Editor</h3>
-                        <p>Visueller Editor für QMK-Keymaps der ZSA Moonlander. Öffnet <code>keymap.c</code> direkt aus dem Dateisystem und synchronisiert jede Änderung live.</p>
+                        <p>Visual editor for ZSA Moonlander QMK keymaps. Opens <code>keymap.c</code> straight from disk and syncs every change live.</p>
                         <ul class="feature-points">
-                            <li>Drag &amp; Drop, Layer, Undo/Redo, Mehrfachauswahl</li>
-                            <li>LED-Farben und Lichteffekte mit Live-Vorschau</li>
-                            <li>Unveränderte Dateien bleiben Byte für Byte identisch</li>
+                            <li>Drag &amp; drop, layers, undo/redo, multi-select</li>
+                            <li>LED colors and lighting effects with live preview</li>
+                            <li>Unchanged files round-trip byte for byte</li>
                         </ul>
                         <div class="tags"><span class="tag">JavaScript</span><span class="tag">File System API</span><span class="tag">QMK</span><span class="tag">Parser</span></div>
                         <div class="links">
-                            <a class="link primary" href="https://leonard-roepcke.github.io/moonlander-layout-editor/" target="_blank" rel="noopener">Editor öffnen <span class="arrow">↗</span></a>
+                            <a class="link primary" href="https://leonard-roepcke.github.io/moonlander-layout-editor/" target="_blank" rel="noopener">Open editor <span class="arrow">↗</span></a>
                             <a class="link" href="https://github.com/leonard-roepcke/moonlander-layout-editor" target="_blank" rel="noopener">Code <span class="arrow">↗</span></a>
                         </div>
                     </div>
                 </article>
 
                 <article class="feature reveal">
-                    <a class="feature-media" href="https://leonard-roepcke.github.io/iona/" target="_blank" rel="noopener" aria-label="Iona öffnen">
-                        <img src="img/iona.webp" alt="Oberfläche des Sprachassistenten Iona mit Start-Call-Button" loading="lazy" width="1200" height="750">
+                    <a class="feature-media" href="https://leonard-roepcke.github.io/iona/" target="_blank" rel="noopener" aria-label="Open Iona">
+                        <img src="img/iona.webp" alt="Iona voice assistant interface with a start call button" loading="lazy" width="1200" height="750">
                     </a>
                     <div class="feature-body">
-                        <div class="feature-kicker">03 · KI · Sprachassistent</div>
+                        <div class="feature-meta"><div class="feature-kicker">03 · AI · Voice assistant</div><span class="ai-badge" title="Largely written with AI (Claude Code) under my direction"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>AI-built</span></div>
                         <h3>Iona</h3>
-                        <p>Ein privater Sprachassistent, der auf dem eigenen Laptop läuft. Spracherkennung und Sprachausgabe bleiben lokal, das Sprachmodell ist austauschbar.</p>
+                        <p>A private voice assistant that runs on your own laptop. Speech recognition and speech output stay local, the language model is swappable.</p>
                         <ul class="feature-points">
-                            <li>Echtzeit-Gespräch über WebRTC, unterbrechbar</li>
-                            <li>Whisper, Piper und Silero VAD lokal</li>
-                            <li>Claude, Ollama oder jede OpenAI-kompatible API</li>
+                            <li>Real-time conversation over WebRTC, interruptible</li>
+                            <li>Whisper, Piper and Silero VAD running locally</li>
+                            <li>Claude, Ollama or any OpenAI-compatible API</li>
                         </ul>
                         <div class="tags"><span class="tag">Python</span><span class="tag">Pipecat</span><span class="tag">WebRTC</span><span class="tag">LLMs</span></div>
                         <div class="links">
-                            <a class="link primary" href="https://leonard-roepcke.github.io/iona/" target="_blank" rel="noopener">Web-UI ansehen <span class="arrow">↗</span></a>
+                            <a class="link primary" href="https://leonard-roepcke.github.io/iona/" target="_blank" rel="noopener">View web UI <span class="arrow">↗</span></a>
                             <a class="link" href="https://github.com/leonard-roepcke/iona" target="_blank" rel="noopener">Code <span class="arrow">↗</span></a>
                         </div>
                     </div>
                 </article>
 
                 <article class="feature reveal">
-                    <a class="feature-media" href="https://leonard-roepcke.github.io/entscheidungsbaum-scrum/" target="_blank" rel="noopener" aria-label="Entscheidungsbäume-Lernplattform öffnen">
-                        <img src="img/entscheidungsbaum.webp" alt="Lernplattform: Wie lernen Maschinen zu entscheiden?" loading="lazy" width="1200" height="750">
+                    <a class="feature-media" href="https://leonard-roepcke.github.io/entscheidungsbaum-scrum/" target="_blank" rel="noopener" aria-label="Open the decision tree learning platform">
+                        <img src="img/entscheidungsbaum.webp" alt="Learning platform: how do machines learn to decide?" loading="lazy" width="1200" height="750">
                     </a>
                     <div class="feature-body">
-                        <div class="feature-kicker">04 · Lernplattform · Teamprojekt</div>
-                        <h3>Entscheidungsbäume verstehen</h3>
-                        <p>Interaktives Lernmaterial zu Entscheidungsbäumen und Gini Impurity, im Scrum-Team entwickelt. Vom geführten Lernpfad bis zum eigenen Baum.</p>
+                        <div class="feature-meta"><div class="feature-kicker">04 · Learning platform · Team project</div></div>
+                        <h3>Understanding Decision Trees</h3>
+                        <p>Interactive learning material on decision trees and Gini impurity, built by a Scrum team. From a guided learning path to building your own tree. (In German.)</p>
                         <ul class="feature-points">
-                            <li>Geführter Lernpfad in 10 Schritten</li>
-                            <li>Gini-Rechner und interaktiver Baum-Builder</li>
-                            <li>Offline-fähig, ganz ohne Frameworks</li>
+                            <li>Guided learning path in 10 steps</li>
+                            <li>Gini calculator and interactive tree builder</li>
+                            <li>Works offline, no frameworks</li>
                         </ul>
                         <div class="tags"><span class="tag">HTML/CSS/JS</span><span class="tag">Machine Learning</span><span class="tag">Scrum</span></div>
                         <div class="links">
-                            <a class="link primary" href="https://leonard-roepcke.github.io/entscheidungsbaum-scrum/" target="_blank" rel="noopener">Lernpfad starten <span class="arrow">↗</span></a>
+                            <a class="link primary" href="https://leonard-roepcke.github.io/entscheidungsbaum-scrum/" target="_blank" rel="noopener">Start learning <span class="arrow">↗</span></a>
                             <a class="link" href="https://github.com/leonard-roepcke/entscheidungsbaum-scrum" target="_blank" rel="noopener">Code <span class="arrow">↗</span></a>
                         </div>
                     </div>
@@ -582,110 +614,110 @@ footer a:hover { color: var(--text); }
             </div>
 
             <div class="more-head reveal">
-                <h3>Weitere Projekte</h3>
-                <div class="filters" role="group" aria-label="Projekte filtern">
-                    <button class="filter" data-filter="all" aria-pressed="true">Alle</button>
+                <h3>More projects</h3>
+                <div class="filters" role="group" aria-label="Filter projects">
+                    <button class="filter" data-filter="all" aria-pressed="true">All</button>
                     <button class="filter" data-filter="web" aria-pressed="false">Web</button>
                     <button class="filter" data-filter="app" aria-pressed="false">Apps</button>
-                    <button class="filter" data-filter="algo" aria-pressed="false">Algorithmen</button>
+                    <button class="filter" data-filter="algo" aria-pressed="false">Algorithms</button>
                     <button class="filter" data-filter="hw" aria-pressed="false">Hardware</button>
                 </div>
             </div>
 
             <div class="grid">
                 <article class="card reveal" data-cat="web hw">
-                    <div class="card-top"><div class="card-icon" aria-hidden="true">🔌</div><span class="card-year">2025</span></div>
+                    <div class="card-top"><div class="card-icon" aria-hidden="true">🔌</div><div class="card-meta"><span class="card-year">2025</span></div></div>
                     <h4>IC World</h4>
-                    <p>Such-App für integrierte Schaltkreise. Ein Ort, um ICs und ihre Nummern schnell nachzuschlagen.</p>
+                    <p>Search app for integrated circuits. One place to look up ICs and their part numbers quickly.</p>
                     <div class="tags"><span class="tag">Next.js</span><span class="tag">Supabase</span><span class="tag">Tailwind</span></div>
                     <div class="card-links"><a href="https://icworld.vercel.app" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/leonard-roepcke/icworld" target="_blank" rel="noopener">Code ↗</a></div>
                 </article>
 
                 <article class="card reveal" data-cat="algo">
-                    <div class="card-top"><div class="card-icon" aria-hidden="true">🐦</div><span class="card-year">2025</span></div>
+                    <div class="card-top"><div class="card-icon" aria-hidden="true">🐦</div><div class="card-meta"><span class="card-year">2025</span></div></div>
                     <h4>Boid Swarm</h4>
-                    <p>Schwarmverhalten aus drei einfachen Regeln: Alignment, Cohesion und Separation. Zusammen mit Jakob gebaut.</p>
+                    <p>Flocking behaviour from three simple rules: alignment, cohesion and separation. Built together with Jakob.</p>
                     <div class="tags"><span class="tag">Python</span><span class="tag">pygame</span><span class="tag">Simulation</span></div>
                     <div class="card-links"><a href="https://github.com/leonard-roepcke/boid_swarm" target="_blank" rel="noopener">Code ↗</a></div>
                 </article>
 
                 <article class="card reveal" data-cat="app">
-                    <div class="card-top"><div class="card-icon" aria-hidden="true">📚</div><span class="card-year">2026</span></div>
-                    <h4>Vokabeltrainer</h4>
-                    <p>Android-App zum Vokabellernen: eigene Wortlisten anlegen, abfragen und im Lernmodus üben.</p>
+                    <div class="card-top"><div class="card-icon" aria-hidden="true">📚</div><div class="card-meta"><span class="ai-badge" title="Largely written with AI (Claude Code) under my direction"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>AI-built</span><span class="card-year">2026</span></div></div>
+                    <h4>Vocabulary Trainer</h4>
+                    <p>Android app for learning vocabulary: create your own word lists, quiz yourself and practise in learning mode.</p>
                     <div class="tags"><span class="tag">JavaScript</span><span class="tag">Capacitor</span><span class="tag">Android</span></div>
                     <div class="card-links"><a href="https://github.com/leonard-roepcke/vokabel-trainer-app/releases/latest" target="_blank" rel="noopener">APK ↗</a><a href="https://github.com/leonard-roepcke/vokabel-trainer-app" target="_blank" rel="noopener">Code ↗</a></div>
                 </article>
 
                 <article class="card reveal" data-cat="app">
-                    <div class="card-top"><div class="card-icon" aria-hidden="true">🔐</div><span class="card-year">2026</span></div>
+                    <div class="card-top"><div class="card-icon" aria-hidden="true">🔐</div><div class="card-meta"><span class="ai-badge" title="Largely written with AI (Claude Code) under my direction"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>AI-built</span><span class="card-year">2026</span></div></div>
                     <h4>Auth Code Trainer</h4>
-                    <p>Trainiert das Merken und Eintippen von 6-stelligen Codes, mit Streaks, Rekord und haptischem Feedback.</p>
+                    <p>Practise memorising and typing 6-digit codes, with streaks, a personal best and haptic feedback.</p>
                     <div class="tags"><span class="tag">TypeScript</span><span class="tag">React Native</span><span class="tag">Expo</span></div>
                     <div class="card-links"><a href="https://github.com/leonard-roepcke/auth-code-learn-app/releases/latest" target="_blank" rel="noopener">APK ↗</a><a href="https://github.com/leonard-roepcke/auth-code-learn-app" target="_blank" rel="noopener">Code ↗</a></div>
                 </article>
 
                 <article class="card reveal" data-cat="app web">
-                    <div class="card-top"><div class="card-icon" aria-hidden="true">❤️</div><span class="card-year">2026</span></div>
+                    <div class="card-top"><div class="card-icon" aria-hidden="true">❤️</div><div class="card-meta"><span class="ai-badge" title="Largely written with AI (Claude Code) under my direction"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>AI-built</span><span class="card-year">2026</span></div></div>
                     <h4>CPR Helper</h4>
-                    <p>Werkzeug für Rettungssanitäter: Metronom mit 110 BPM und Beatmungs-Takt für 30:2, 15:2 und 10:1.</p>
+                    <p>A tool for paramedics: a 110 BPM metronome with ventilation timing for 30:2, 15:2 and 10:1.</p>
                     <div class="tags"><span class="tag">Vite</span><span class="tag">Web Audio</span><span class="tag">Android</span></div>
                     <div class="card-links"><a href="https://github.com/leonard-roepcke/cpr-helper-app" target="_blank" rel="noopener">Code ↗</a></div>
                 </article>
 
                 <article class="card reveal" data-cat="algo">
-                    <div class="card-top"><div class="card-icon" aria-hidden="true">⭕</div><span class="card-year">2026</span></div>
-                    <h4>TicTacToe Alpha-Beta</h4>
-                    <p>Ein unschlagbarer TicTacToe-Gegner mit Minimax und Alpha-Beta-Pruning.</p>
-                    <div class="tags"><span class="tag">Python</span><span class="tag">Minimax</span><span class="tag">Spieltheorie</span></div>
+                    <div class="card-top"><div class="card-icon" aria-hidden="true">⭕</div><div class="card-meta"><span class="card-year">2026</span></div></div>
+                    <h4>Tic-Tac-Toe Alpha-Beta</h4>
+                    <p>An unbeatable tic-tac-toe opponent using minimax with alpha-beta pruning.</p>
+                    <div class="tags"><span class="tag">Python</span><span class="tag">Minimax</span><span class="tag">Game theory</span></div>
                     <div class="card-links"><a href="https://github.com/leonard-roepcke/TikTakToeAlthaBeta" target="_blank" rel="noopener">Code ↗</a></div>
                 </article>
 
                 <article class="card reveal" data-cat="hw algo">
-                    <div class="card-top"><div class="card-icon" aria-hidden="true">🧮</div><span class="card-year">2026</span></div>
+                    <div class="card-top"><div class="card-icon" aria-hidden="true">🧮</div><div class="card-meta"><span class="card-year">2026</span></div></div>
                     <h4>CPU in Python</h4>
-                    <p>Eine CPU aus Logik-Gattern, Schritt für Schritt in Python aufgebaut. Der Vorläufer von phdl.</p>
-                    <div class="tags"><span class="tag">Python</span><span class="tag">Logik-Gatter</span></div>
+                    <p>A CPU built from logic gates, step by step in Python. The predecessor of phdl.</p>
+                    <div class="tags"><span class="tag">Python</span><span class="tag">Logic gates</span></div>
                     <div class="card-links"><a href="https://github.com/leonard-roepcke/CPU" target="_blank" rel="noopener">Code ↗</a></div>
                 </article>
 
                 <article class="card reveal" data-cat="algo">
-                    <div class="card-top"><div class="card-icon" aria-hidden="true">🧬</div><span class="card-year">2025</span></div>
+                    <div class="card-top"><div class="card-icon" aria-hidden="true">🧬</div><div class="card-meta"><span class="card-year">2025</span></div></div>
                     <h4>Simple AI Evolution</h4>
-                    <p>Neuronale Strukturen, die sich durch Mutation und Selektion entwickeln. Ohne Matrizen, ohne Libraries.</p>
+                    <p>Neural-like structures that evolve through mutation and selection. No matrices, no libraries.</p>
                     <div class="tags"><span class="tag">Python</span><span class="tag">Evolution</span></div>
                     <div class="card-links"><a href="https://github.com/leonard-roepcke/simple-ai" target="_blank" rel="noopener">Code ↗</a></div>
                 </article>
 
                 <article class="card reveal" data-cat="web">
-                    <div class="card-top"><div class="card-icon" aria-hidden="true">🎮</div><span class="card-year">2025</span></div>
+                    <div class="card-top"><div class="card-icon" aria-hidden="true">🎮</div><div class="card-meta"><span class="card-year">2025</span></div></div>
                     <h4>Last Cell Core</h4>
-                    <p>Ein Spiel, in zwei Wochen für den Pirate Software Game Jam entwickelt.</p>
-                    <div class="tags"><span class="tag">JavaScript</span><span class="tag">p5.js</span><span class="tag">Game Jam</span></div>
+                    <p>A game built in two weeks for the Pirate Software Game Jam.</p>
+                    <div class="tags"><span class="tag">JavaScript</span><span class="tag">p5.js</span><span class="tag">Game jam</span></div>
                     <div class="card-links"><a href="https://github.com/leonard-roepcke/last-cell-core" target="_blank" rel="noopener">Code ↗</a></div>
                 </article>
 
                 <article class="card reveal" data-cat="algo">
-                    <div class="card-top"><div class="card-icon" aria-hidden="true">📐</div><span class="card-year">2025</span></div>
+                    <div class="card-top"><div class="card-icon" aria-hidden="true">📐</div><div class="card-meta"><span class="card-year">2025</span></div></div>
                     <h4>Knowledge Archive</h4>
-                    <p>Zentrales Wissensarchiv für Mathe, Informatik und Naturwissenschaften als strukturiertes LaTeX-Dokument.</p>
-                    <div class="tags"><span class="tag">LaTeX</span><span class="tag">Mathe</span></div>
+                    <p>A central archive for maths, computer science and natural science, written as one structured LaTeX document. (In German.)</p>
+                    <div class="tags"><span class="tag">LaTeX</span><span class="tag">Maths</span></div>
                     <div class="card-links"><a href="https://leonard-roepcke.github.io/Knowledge-Archive/main_docs/central_document/central_document.pdf" target="_blank" rel="noopener">PDF ↗</a><a href="https://github.com/leonard-roepcke/Knowledge-Archive" target="_blank" rel="noopener">Code ↗</a></div>
                 </article>
 
                 <article class="card reveal" data-cat="web">
-                    <div class="card-top"><div class="card-icon" aria-hidden="true">🗺️</div><span class="card-year">2026</span></div>
-                    <h4>Enricos Journey</h4>
-                    <p>Foto-Timeline als Website für meinen Bruder. Inhalte kommen aus JSON und Markdown.</p>
+                    <div class="card-top"><div class="card-icon" aria-hidden="true">🗺️</div><div class="card-meta"><span class="card-year">2026</span></div></div>
+                    <h4>Enrico's Journey</h4>
+                    <p>A photo timeline website for my brother. Content comes from JSON and Markdown.</p>
                     <div class="tags"><span class="tag">Next.js</span><span class="tag">Tailwind</span></div>
                     <div class="card-links"><a href="https://leonard-roepcke.github.io/enricos-journey/" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/leonard-roepcke/enricos-journey" target="_blank" rel="noopener">Code ↗</a></div>
                 </article>
 
                 <article class="card reveal" data-cat="algo">
-                    <div class="card-top"><div class="card-icon" aria-hidden="true">🎯</div><span class="card-year">2025</span></div>
+                    <div class="card-top"><div class="card-icon" aria-hidden="true">🎯</div><div class="card-meta"><span class="card-year">2025</span></div></div>
                     <h4>Vector Game</h4>
-                    <p>Kreise fliegen auf den Ursprung zu. Abschießen, indem man Vektor-Koordinaten eintippt. Minimalistisch und mathematisch.</p>
-                    <div class="tags"><span class="tag">Python</span><span class="tag">Lineare Algebra</span></div>
+                    <p>Circles fly toward the origin; pop them by typing vector coordinates. Minimal, visual and math-focused.</p>
+                    <div class="tags"><span class="tag">Python</span><span class="tag">Linear algebra</span></div>
                     <div class="card-links"><a href="https://github.com/leonard-roepcke/vector_game" target="_blank" rel="noopener">Code ↗</a></div>
                 </article>
             </div>
@@ -695,28 +727,28 @@ footer a:hover { color: var(--text); }
     <section id="about">
         <div class="container about">
             <div class="about-text reveal">
-                <span class="eyebrow">Über mich</span>
-                <h2>Lernen durch Bauen</h2>
+                <span class="eyebrow">About me</span>
+                <h2>Learning by building</h2>
                 <br>
-                <p>Ich studiere <strong>Informatik</strong> und lerne am liebsten, indem ich Dinge selbst baue. Angefangen bei Schwarm-Simulationen und evolutionären Algorithmen, inzwischen bei einer eigenen <strong>Hardware-Sprache mit Rust-Simulator</strong>.</p>
-                <p>Besonders spannend finde ich <strong>Algorithmen</strong>, <strong>Compiler und Simulation</strong> und saubere <strong>Software-Architektur</strong> wie die hexagonale Architektur.</p>
-                <p>Viele meiner Tools entstehen aus meinem eigenen Alltag: vom Tastatur-Layout bis zur Lern-App für die Uni.</p>
+                <p>I study <strong>computer science</strong> and learn best by building things myself. It started with swarm simulations and evolutionary algorithms; now I'm working on my own <strong>hardware language with a Rust simulator</strong>.</p>
+                <p>I'm especially into <strong>algorithms</strong>, <strong>compilers and simulation</strong> and clean <strong>software architecture</strong> such as hexagonal architecture.</p>
+                <p>Many of my tools come from my own daily life, from my keyboard layout to learning apps for university. For newer projects I work with AI coding agents: I set the direction, review and test, and they write much of the code.</p>
             </div>
             <div class="skill-groups reveal">
                 <div class="skill-group">
-                    <h4>Sprachen</h4>
+                    <h4>Languages</h4>
                     <div class="tags"><span class="tag">Python</span><span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">Rust</span><span class="tag">Java</span><span class="tag">C++</span></div>
                 </div>
                 <div class="skill-group">
-                    <h4>Web &amp; Apps</h4>
+                    <h4>Web &amp; apps</h4>
                     <div class="tags"><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">React Native</span><span class="tag">Tailwind</span><span class="tag">WebAssembly</span><span class="tag">Supabase</span></div>
                 </div>
                 <div class="skill-group">
-                    <h4>Informatik &amp; Hardware</h4>
-                    <div class="tags"><span class="tag">Algorithmen</span><span class="tag">Compilerbau</span><span class="tag">Logik-Gatter</span><span class="tag">CPU-Design</span><span class="tag">Arduino</span><span class="tag">Machine Learning</span></div>
+                    <h4>Computer science &amp; hardware</h4>
+                    <div class="tags"><span class="tag">Algorithms</span><span class="tag">Compilers</span><span class="tag">Logic gates</span><span class="tag">CPU design</span><span class="tag">Arduino</span><span class="tag">Machine learning</span></div>
                 </div>
                 <div class="skill-group">
-                    <h4>Werkzeuge</h4>
+                    <h4>Tools</h4>
                     <div class="tags"><span class="tag">Git</span><span class="tag">Linux</span><span class="tag">LaTeX</span><span class="tag">QMK</span><span class="tag">Claude Code</span></div>
                 </div>
             </div>
@@ -726,9 +758,9 @@ footer a:hover { color: var(--text); }
     <section id="contact">
         <div class="container">
             <div class="contact-card reveal">
-                <span class="eyebrow">Kontakt</span>
-                <h2>Lass uns etwas <span class="gradient-text">zusammen bauen.</span></h2>
-                <p>Ich freue mich über Feedback, Fragen oder Ideen für gemeinsame Projekte.</p>
+                <span class="eyebrow">Contact</span>
+                <h2>Let's <span class="gradient-text">build something together.</span></h2>
+                <p>I'm happy to hear feedback, questions or ideas for projects we could work on together.</p>
                 <div class="hero-actions">
                     <a href="mailto:leonard@roepcke.me" class="btn btn-primary">leonard@roepcke.me</a>
                     <a href="https://github.com/leonard-roepcke" class="btn" target="_blank" rel="noopener">
@@ -743,8 +775,8 @@ footer a:hover { color: var(--text); }
 
 <footer>
     <div class="container">
-        <span>© 2026 Leonard Röpcke</span>
-        <a href="#home">Nach oben ↑</a>
+        <span>© 2026 Leonard Röpcke · This site was built with Claude Code</span>
+        <a href="#home">Back to top ↑</a>
     </div>
 </footer>
 
