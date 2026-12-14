@@ -54,35 +54,19 @@
 
 <main id="main">
   <section class="mn-container mn-hero">
-    <div class="mn-split mn-split--top" style="--mn-split:1.1fr .9fr">
-      <div>
-        <span class="mn-eyebrow">First-semester computer science student · Konstanz</span>
-        <h1 class="mn-hero__title">Hi, I'm Leonard.</h1>
-        <p class="mn-hero__lead">I like understanding things from the bottom up, so I usually end up building them myself: logic gates into a GPU, matrices into a neural net, a few bash scripts into a learning system I use every morning. Best coding hours: 4 to 7 am.</p>
-        <div class="mn-row">
-          <a class="mn-btn mn-btn--lg" href="#projects">See projects</a>
-          <a class="mn-btn mn-btn--secondary mn-btn--lg" href="mailto:leonard@roepcke.me"><i data-mn-icon="mail"></i>Send an email</a>
-        </div>
-        <div class="mn-grid mn-grid--3 mn-gap-3" style="margin-top:var(--mn-7)">
-          <div class="mn-card mn-stat"><span class="mn-stat__label">Public repos</span><span class="mn-stat__value" id="repo-count">44</span></div>
-          <div class="mn-card mn-stat"><span class="mn-stat__label">Live demos</span><span class="mn-stat__value">7</span></div>
-          <div class="mn-card mn-stat"><span class="mn-stat__label">Main languages</span><span class="mn-stat__value mn-small">Python · C++ · Java</span></div>
-        </div>
+    <div style="max-width:760px">
+      <span class="mn-eyebrow">Computer science student · Konstanz</span>
+      <h1 class="mn-hero__title">Hi, I'm Leonard.</h1>
+      <p class="mn-hero__lead">I'm in my first semester of computer science in Konstanz. I started coding with Scratch as a kid and never really stopped. I just like building things myself until I understand how they work, which once turned into a little GPU made from real logic chips. When I'm not coding, I'm probably cooking, doing calisthenics or explaining something to a friend. Have a look around, and if you want to talk, just write me!</p>
+      <div class="mn-row">
+        <a class="mn-btn mn-btn--lg" href="#projects">See projects</a>
+        <a class="mn-btn mn-btn--secondary mn-btn--lg" href="mailto:leonard@roepcke.me"><i data-mn-icon="mail"></i>Send an email</a>
       </div>
-      <figure class="mn-media" style="margin:0">
-        <figcaption class="mn-sr-only">Example: an 8-bit adder written in phdl</figcaption>
-<pre class="mn-code" style="margin:0"># Hardware, written like Python
-chip FullAdder(a, b, cin) -&gt; (sum, cout):
-    sum  = a ^ b ^ cin
-    cout = (a &amp; b) | (cin &amp; (a ^ b))
-
-chip Add[N=8](a[N], b[N], cin):
-    carry = cin
-    for i in range(N):
-        sum[i], carry = FullAdder(
-            a[i], b[i], carry)
-    cout = carry</pre>
-      </figure>
+      <div class="mn-grid mn-grid--3 mn-gap-3" style="margin-top:var(--mn-7)">
+        <div class="mn-card mn-stat"><span class="mn-stat__label">Public repos</span><span class="mn-stat__value" id="repo-count">44</span></div>
+        <div class="mn-card mn-stat"><span class="mn-stat__label">Live demos</span><span class="mn-stat__value">7</span></div>
+        <div class="mn-card mn-stat"><span class="mn-stat__label">Main languages</span><span class="mn-stat__value mn-small">Python · C++ · Java</span></div>
+      </div>
     </div>
   </section>
 
