@@ -6,6 +6,7 @@ import { join } from 'node:path';
 
 const BASE_URL = 'https://leonard-roepcke.github.io/';
 const PROJECTS = {
+  'style-library': { path: 'website-style-library/', schemes: ['light', 'dark'] },
   phdl: { path: 'phdl/', schemes: ['light', 'dark'] },
   moonlander: { path: 'moonlander-layout-editor/', schemes: ['light', 'dark'] },
   iona: { path: 'iona/', schemes: ['light', 'dark'] },
