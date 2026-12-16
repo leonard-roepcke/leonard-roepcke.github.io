@@ -9,7 +9,7 @@ const PROJECTS = {
   phdl: { path: 'phdl/', schemes: ['light', 'dark'] },
   moonlander: { path: 'moonlander-layout-editor/', schemes: ['light', 'dark'] },
   iona: { path: 'iona/', schemes: ['light', 'dark'] },
-  entscheidungsbaum: { path: 'entscheidungsbaum-scrum/', schemes: ['dark'] },
+  entscheidungsbaum: { path: 'entscheidungsbaum-scrum/', schemes: ['light', 'dark'] },
 };
 const VIEWPORT = { width: 1200, height: 750 };
 const IMG_DIR = new URL('../img/', import.meta.url).pathname;
